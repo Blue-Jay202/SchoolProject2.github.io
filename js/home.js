@@ -1,11 +1,11 @@
-// Homepage-only welcome popup. It is intentionally not loaded by other pages.
+// Homepage-only welcome popup. 
 window.addEventListener('load', function () {
   window.setTimeout(function () {
     window.alert('Welcome to the James Webb Space Telescope Explorer! Discover how Webb was built and what it studies today.');
   }, 250);
 });
 
-// Student-written interactive function: responds to the visitor's chosen topic.
+// written interactive function: responds to the visitor's chosen topic.
 function exploreTopic() {
   var field = document.getElementById('topicInput');
   var output = document.getElementById('answerBox');
